@@ -43,12 +43,15 @@
 		component: './TodoList',
 		icon: 'ArrowsAltOutlined',
 	},
+	
+    
 	{
-		path: '/guess-number',
-		name: 'GuessNumber',
-		component: './GuessNumber',
+		path: '/KTGK',
+		name: 'Kiểm tra giữa kì ',
+		component: './KTGK',
 		icon: 'ArrowsAltOutlined',
 	},
+
 
 	// DANH MUC HE THONG
 	// {
@@ -103,4 +106,5 @@
 		component: './exception/404',
 	},
 ];
+
 
